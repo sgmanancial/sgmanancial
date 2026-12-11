@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102b36">
+<meta name="description" content="SG Manancial: contabilidade e assessoria empresarial para manter sua empresa regular, organizada e preparada para crescer. Regularização de CNPJ inapto com atendimento em até 24 horas.">
+<title>SG Manancial | Contabilidade e Assessoria Empresarial</title>
+<style>
+:root{--navy:#104D8C;--navy2:#0B3768;--teal:#287B61;--mint:#DDF1E5;--cream:#F5F8FC;--white:#fff;--ink:#18324A;--muted:#647587;--line:#E1E9F1;--gold:#C6A64C}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}a{text-decoration:none;color:inherit}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(11,55,104,.97);backdrop-filter:blur(12px);color:white;border-bottom:1px solid rgba(255,255,255,.1)}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.08em;font-size:19px}.brand-mark{width:39px;height:39px;border:1px solid var(--mint);border-radius:12px;display:grid;place-items:center;color:var(--mint);font-family:Georgia,serif;font-size:20px}.brand small{display:block;font-size:9px;letter-spacing:.28em;color:#b8ccc9;font-weight:500;margin-top:-4px}.navlinks{display:flex;align-items:center;gap:27px;font-size:13px;color:#d5e1df}.navlinks a:hover{color:var(--mint)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 21px;border-radius:7px;font-weight:750;font-size:13px;transition:.2s;border:1px solid transparent}.btn:hover{transform:translateY(-2px)}.btn-primary{background:var(--teal);color:white}.btn-primary:hover{background:#258b87}.btn-light{background:white;color:var(--navy)}.btn-outline{border-color:rgba(255,255,255,.35);color:white}.menu{display:none;background:none;border:0;color:white;font-size:26px}
+.hero{background:radial-gradient(circle at 82% 25%,rgba(47,130,122,.28),transparent 32%),linear-gradient(115deg,#0B3768 0%,#104D8C 58%,#17634F 100%);color:white;overflow:hidden;position:relative}.hero:after{content:"";position:absolute;width:520px;height:520px;border:1px solid rgba(201,228,217,.13);border-radius:50%;right:-120px;top:-170px;box-shadow:0 0 0 55px rgba(201,228,217,.025),0 0 0 110px rgba(201,228,217,.02)}.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:55px;min-height:620px;padding:80px 0;position:relative;z-index:1}.eyebrow{display:inline-flex;align-items:center;gap:10px;text-transform:uppercase;letter-spacing:.19em;font-size:10px;font-weight:800;color:var(--mint)}.eyebrow:before{content:"";width:27px;height:1px;background:var(--gold)}h1{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:clamp(43px,5.4vw,68px);line-height:1.06;letter-spacing:-.035em;margin:24px 0}.hero h1 em{font-style:italic;color:var(--mint)}.hero-copy{max-width:570px;color:#d1ddda;font-size:16px;line-height:1.85}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:31px}.trustline{display:flex;align-items:center;gap:12px;margin-top:42px;color:#c1d1ce;font-size:12px}.trustline strong{color:white}.dot{width:7px;height:7px;border-radius:50%;background:#9bc9b6;box-shadow:0 0 0 5px rgba(155,201,182,.13)}
+.hero-card{position:relative;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:30px;backdrop-filter:blur(8px);box-shadow:0 30px 80px rgba(0,0,0,.16)}.card-top{display:flex;justify-content:space-between;align-items:center;color:#d4e4df;font-size:11px;letter-spacing:.12em;text-transform:uppercase}.card-icon{width:40px;height:40px;border-radius:12px;background:rgba(201,228,217,.13);display:grid;place-items:center;color:var(--mint);font-size:20px}.hero-card h3{font-family:Georgia,serif;font-weight:500;font-size:28px;line-height:1.2;margin:27px 0 8px}.hero-card p{color:#c4d4d0;font-size:13px}.metric{display:flex;align-items:center;justify-content:space-between;border-top:1px solid rgba(255,255,255,.15);padding:17px 0;color:#e9f0ed;font-size:13px}.metric span:last-child{color:var(--mint);font-size:18px}.metric:last-child{padding-bottom:0}
+section{padding:92px 0}.section-head{max-width:680px;margin-bottom:42px}.kicker{font-size:10px;letter-spacing:.2em;text-transform:uppercase;font-weight:800;color:var(--teal)}h2{font-family:Georgia,serif;font-size:clamp(34px,4vw,48px);line-height:1.13;font-weight:500;letter-spacing:-.025em;color:var(--navy);margin:15px 0}.section-head p,.intro p{color:var(--muted);font-size:15px;line-height:1.85}
+.problem{background:white}.problem-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center}.quote-box{background:var(--navy);color:white;padding:38px;border-radius:13px;position:relative;overflow:hidden}.quote-box:after{content:"“";position:absolute;right:20px;top:-45px;font-family:Georgia;font-size:190px;color:rgba(201,228,217,.12)}.quote-box p{font-family:Georgia,serif;font-size:29px;line-height:1.3;margin:0;position:relative;z-index:1}.quote-box span{display:block;margin-top:24px;color:var(--mint);font-size:10px;text-transform:uppercase;letter-spacing:.16em}.benefits{display:grid;gap:22px}.benefit{display:grid;grid-template-columns:42px 1fr;gap:15px}.benefit-icon{width:40px;height:40px;border-radius:10px;background:#e7f1eb;color:var(--teal);display:grid;place-items:center;font-size:18px}.benefit h3{font-size:16px;margin:0 0 4px;color:var(--navy)}.benefit p{font-size:13px;color:var(--muted);margin:0;line-height:1.7}
+.services{background:var(--cream)}.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.service{background:white;border:1px solid var(--line);padding:26px 22px;border-radius:11px;min-height:225px;transition:.25s}.service:hover{transform:translateY(-5px);box-shadow:0 18px 35px rgba(16,43,54,.08);border-color:#bfd8cd}.service .num{font-family:Georgia,serif;font-size:26px;color:#9dbdb0}.service h3{font-size:16px;color:var(--navy);margin:18px 0 9px}.service p{font-size:12px;color:var(--muted);line-height:1.75;margin:0}
+.method{background:#eaf1ec}.method-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:step}.step{padding:26px 22px;background:rgba(255,255,255,.72);border-radius:10px;position:relative}.step:before{counter-increment:step;content:"0" counter(step);font-family:Georgia,serif;font-size:32px;color:var(--teal)}.step h3{font-size:16px;color:var(--navy);margin:17px 0 7px}.step p{font-size:12px;color:var(--muted);margin:0;line-height:1.7}
+.about{background:white}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.about-panel{background:var(--navy);padding:42px;border-radius:14px;color:white}.about-panel .big{font-family:Georgia,serif;font-size:62px;color:var(--mint);line-height:1}.about-panel p{color:#d1ddda;font-size:14px;line-height:1.8}.about-text p{color:var(--muted);font-size:14px;line-height:1.9}.about-points{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.pill{border:1px solid var(--line);border-radius:30px;padding:9px 13px;font-size:11px;color:var(--navy);background:var(--cream)}
+.cta{background:linear-gradient(110deg,#0B3768,#17634F);color:white;text-align:center}.cta h2{color:white;max-width:720px;margin:15px auto}.cta p{color:#d0dfdb;max-width:600px;margin:0 auto 28px;font-size:14px;line-height:1.8}.cta .eyebrow{justify-content:center}
+.faq{background:var(--cream)}.faq-list{max-width:820px}.faq details{border-bottom:1px solid #dce4df;padding:20px 0}.faq summary{cursor:pointer;list-style:none;font-weight:750;color:var(--navy);font-size:15px;display:flex;justify-content:space-between;gap:20px}.faq summary:after{content:"+";font-size:21px;color:var(--teal);font-weight:400}.faq details[open] summary:after{content:"−"}.faq details p{font-size:13px;color:var(--muted);line-height:1.8;max-width:740px}
+.contact{background:white}.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:65px}.contact-info p{color:var(--muted);font-size:14px;line-height:1.8}.contact-item{margin-top:22px;font-size:13px;color:var(--navy)}.contact-item strong{display:block;font-size:10px;text-transform:uppercase;letter-spacing:.15em;color:var(--teal);margin-bottom:4px}
+form{background:var(--cream);padding:30px;border-radius:12px;display:grid;grid-template-columns:1fr 1fr;gap:15px}label{font-size:11px;font-weight:750;color:var(--navy);display:block;margin-bottom:6px}.field.full{grid-column:1/-1}input,select,textarea{width:100%;padding:13px 14px;border:1px solid #dce5df;border-radius:6px;background:white;font:inherit;font-size:13px;color:var(--ink);outline:none}input:focus,select:focus,textarea:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(28,119,117,.1)}textarea{min-height:100px;resize:vertical}.form-note{grid-column:1/-1;font-size:10px;color:var(--muted);margin:0}
+footer{background:#08294D;color:#c3d2ce;padding:35px 0}.footer-row{display:flex;justify-content:space-between;align-items:center;gap:25px}.footer-row p{font-size:11px;margin:0;color:#9db0ac}.footer-brand{font-weight:800;letter-spacing:.1em;color:white;font-size:15px}.footer-brand small{display:block;font-weight:400;font-size:9px;letter-spacing:.2em;color:#9db0ac}
+.float{position:fixed;right:22px;bottom:22px;z-index:30;background:#287B61;color:white;padding:14px 18px;border-radius:40px;box-shadow:0 8px 25px rgba(0,0,0,.2);font-size:12px;font-weight:800}
+@media(max-width:900px){.navlinks{display:none;position:absolute;top:78px;left:0;right:0;background:var(--navy);padding:22px;flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu{display:block}.nav>.btn{display:none}.hero-grid{grid-template-columns:1fr;gap:35px;padding:70px 0}.hero-card{max-width:550px}.problem-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:35px}.service-grid,.method-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.wrap{width:min(100% - 32px,1160px)}section{padding:68px 0}.hero-grid{min-height:auto;padding:62px 0}.hero-copy{font-size:14px}.hero-card{padding:23px}.service-grid,.method-grid{grid-template-columns:1fr}.service{min-height:0}.quote-box{padding:28px}.quote-box p{font-size:25px}.about-panel{padding:30px}.about-panel .big{font-size:52px}form{grid-template-columns:1fr;padding:20px}.field.full,.form-note{grid-column:auto}.footer-row{align-items:flex-start;flex-direction:column}.float{right:14px;bottom:14px}}
+
+.cnpj-highlight{background:#EAF4EE;padding:62px 0}
+.cnpj-box{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;background:white;border:1px solid #d8e7dd;border-left:5px solid var(--gold);border-radius:13px;padding:30px 34px;box-shadow:0 14px 35px rgba(16,43,54,.06)}
+.cnpj-box h2{font-size:clamp(28px,3.3vw,39px);margin:9px 0}.cnpj-box p{color:var(--muted);font-size:13px;line-height:1.8;max-width:720px;margin:0}
+.cnpj-badge{display:inline-flex;background:#e8f3ed;color:#17634F;border-radius:30px;padding:7px 12px;font-size:10px;font-weight:850;letter-spacing:.12em;text-transform:uppercase}
+.cnpj-box .btn{white-space:nowrap}
+@media(max-width:760px){.cnpj-box{grid-template-columns:1fr;padding:25px}.cnpj-box .btn{justify-self:start}}
+
+
+/* Identidade visual atualizada — Grupo SG Manancial */
+.anniversary-card{display:inline-block;margin-top:22px;padding:8px 12px;border-radius:8px;background:rgba(198,166,76,.16);color:#F3D98D;font-size:11px;font-weight:800;letter-spacing:.06em}
+:root{--shadow:0 18px 50px rgba(11,55,104,.09)}
+body{background:#f5f8fc;color:var(--ink)}
+header{box-shadow:0 8px 28px rgba(5,35,68,.12)}
+.nav{height:84px}
+.brand{font-size:16px;letter-spacing:.07em}
+.brand-mark{width:45px;height:45px;border:0;border-radius:14px;background:linear-gradient(145deg,#104D8C,#0B3768);color:#fff;box-shadow:0 7px 18px rgba(16,77,140,.25);font-weight:800}
+.brand small{color:#c8dced;letter-spacing:.19em}
+.btn{border-radius:999px;padding:14px 23px}
+.btn-primary{background:linear-gradient(110deg,#104D8C,#287B61);box-shadow:0 8px 20px rgba(16,77,140,.18)}
+.btn-primary:hover{background:linear-gradient(110deg,#0B3768,#17634F)}
+.hero{background:radial-gradient(circle at 82% 20%,rgba(198,166,76,.19),transparent 28%),linear-gradient(120deg,#08294D 0%,#104D8C 60%,#17634F 120%)}
+.hero:after{border-color:rgba(255,255,255,.15)}
+.hero-grid{min-height:650px}
+.hero h1{font-size:clamp(44px,5.5vw,72px);letter-spacing:-.045em}
+.hero h1 em{color:#DCEFE2}
+.eyebrow{color:#DCEFE2}
+.eyebrow:before{background:var(--gold)}
+.anniversary-pill{display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:9px 14px;border:1px solid rgba(231,207,131,.55);border-radius:999px;background:rgba(198,166,76,.13);color:#F3D98D;font-size:10px;font-weight:850;letter-spacing:.13em}
+.hero-card{border-radius:22px;background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.22);box-shadow:0 28px 80px rgba(0,0,0,.2)}
+.card-icon{background:rgba(198,166,76,.18);color:#F3D98D}
+section{padding:100px 0}
+.kicker{color:#287B61}
+h2{color:#0B3768}
+.problem,.about,.contact{background:#fff}
+.quote-box{background:linear-gradient(145deg,#0B3768,#104D8C);border-radius:20px;box-shadow:var(--shadow)}
+.quote-box span{color:#E8D38F}
+.benefit-icon{background:#EAF4EE;color:#287B61;border-radius:13px}
+.service{border:1px solid #e5ecf3;border-radius:17px;box-shadow:0 5px 20px rgba(11,55,104,.025)}
+.service:hover{box-shadow:var(--shadow);border-color:#b7d6c5}
+.service .num{color:#C6A64C}
+.method{background:linear-gradient(135deg,#edf4fa,#edf5ef)}
+.step{border:1px solid rgba(16,77,140,.07);border-radius:16px;box-shadow:0 8px 25px rgba(11,55,104,.035)}
+.step:before{color:#287B61}
+.about-panel{background:linear-gradient(145deg,#0B3768,#104D8C 72%,#17634F);border-radius:20px;box-shadow:var(--shadow)}
+.about-panel .big{font-size:76px;color:#F0D98F;font-weight:600}
+.about-panel .big small{font:800 15px Inter,Arial,sans-serif;letter-spacing:.18em;color:#DCEFE2}
+.pill{background:#f5f8fc;border-color:#e1e9f1;border-radius:999px}
+.cta{background:radial-gradient(circle at 85% 10%,rgba(198,166,76,.2),transparent 30%),linear-gradient(110deg,#08294D,#104D8C 65%,#17634F)}
+.cnpj-highlight{background:#edf4f8}
+.cnpj-box{border:1px solid #e2eaf0;border-left:5px solid var(--gold);border-radius:18px;box-shadow:var(--shadow)}
+.cnpj-badge{background:#eaf4ee;color:#17634f}
+.faq details{border-color:#e1e9f1}
+.faq summary:after{color:#287B61}
+form{background:#f5f8fc;border:1px solid #e6edf3;border-radius:18px}
+input,select,textarea{border-radius:10px;border-color:#dce6ef}
+input:focus,select:focus,textarea:focus{border-color:#287B61;box-shadow:0 0 0 3px rgba(40,123,97,.12)}
+footer{background:#08294D}
+.float{background:#287B61;border-radius:999px;box-shadow:0 12px 28px rgba(8,41,77,.24)}
+@media(max-width:900px){.navlinks{background:#0B3768}.hero-grid{padding:72px 0}}
+@media(max-width:560px){section{padding:72px 0}.brand{font-size:13px}.brand small{font-size:8px}.anniversary-pill{font-size:9px}.about-panel .big{font-size:64px}}
+
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#inicio" aria-label="SG Manancial início"><span class="brand-mark">SG</span><span>GRUPO SG MANANCIAL<small>GESTÃO • PROCESSOS • RESULTADOS</small></span></a>
+  <nav class="navlinks" id="navlinks"><a href="#solucoes">Serviços</a><a href="#cnpj">CNPJ inapto</a><a href="#sobre">A SG Manancial</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav>
+  <a class="btn btn-outline" href="#contato">Fale com um especialista ↗</a>
+  <button class="menu" aria-label="Abrir menu" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button>
+ </div>
+</header>
+<main>
+<section class="hero" id="inicio"><div class="wrap hero-grid">
+ <div><span class="eyebrow">Contabilidade e assessoria para empresas</span><div class="anniversary-pill">✦ 11 ANOS DO GRUPO · 2015—2026</div>
+  <h1>Sua empresa em dia. Seu crescimento em <em>boas mãos.</em></h1>
+  <p class="hero-copy">A SG Manancial cuida da contabilidade, das obrigações fiscais e das rotinas empresariais para que você tenha mais tranquilidade para administrar seu negócio. Conte com uma equipe experiente para manter sua empresa regular e apoiar cada etapa da sua jornada.</p>
+  <div class="hero-actions"><a class="btn btn-primary" href="#contato">Solicitar atendimento ↗</a><a class="btn btn-outline" href="#solucoes">Conheça nossos serviços</a></div>
+  <div class="trustline"><i class="dot"></i><span><strong>Desde 1995 ao lado de empresas.</strong> Atendimento próximo, responsável e especializado.</span></div>
+ </div>
+ <div class="hero-card"><div class="card-top"><span>Grupo SG Manancial</span><span class="card-icon">✦</span></div><div class="anniversary-card">11 anos de história • 2015—2026</div><h3>Contabilidade que acompanha a realidade da sua empresa.</h3><p>Da abertura à rotina fiscal, do departamento pessoal à regularização cadastral.</p><div class="metric"><span>Contabilidade empresarial</span><span>01</span></div><div class="metric"><span>Fiscal e tributário</span><span>02</span></div><div class="metric"><span>Departamento pessoal</span><span>03</span></div><div class="metric"><span>Regularização de CNPJ</span><span>04</span></div></div>
+</div></section>
+<section class="cnpj-highlight" id="cnpj"><div class="wrap"><div class="cnpj-box">
+ <div><span class="cnpj-badge">Atendimento prioritário • CNPJ inapto</span><h2>Seu CNPJ está inapto? Nós podemos ajudar.</h2><p>A SG Manancial atua na análise das pendências e na regularização do cadastro da sua empresa. <strong>Atendimento e início dos procedimentos em até 24 horas</strong>, após o recebimento das informações e documentos necessários. O prazo para a efetiva reativação depende da situação cadastral e do processamento pelos órgãos responsáveis.</p></div>
+ <a class="btn btn-primary" href="https://wa.me/5511913280996?text=Olá!%20Meu%20CNPJ%20está%20inapto%20e%20quero%20uma%20avaliação." target="_blank" rel="noopener">Regularizar meu CNPJ ↗</a>
+</div></div></section>
+<section class="problem"><div class="wrap problem-grid">
+ <div class="quote-box"><p>Você cuida do seu negócio. A gente cuida da contabilidade para ele seguir em frente.</p><span>Contabilidade próxima e estratégica</span></div>
+ <div><div class="section-head"><span class="kicker">Mais tranquilidade para sua empresa</span><h2>Decisões melhores começam com uma empresa bem assessorada.</h2><p>Manter obrigações em dia, compreender os números e cumprir as exigências fiscais faz parte de uma gestão saudável. A SG Manancial oferece suporte contábil e empresarial para que você tenha clareza sobre suas responsabilidades e mais segurança na condução do negócio.</p></div>
+  <div class="benefits">
+   <div class="benefit"><span class="benefit-icon">✓</span><div><h3>Regularidade e conformidade</h3><p>Acompanhamento das obrigações contábeis, fiscais e trabalhistas conforme o enquadramento da empresa.</p></div></div>
+   <div class="benefit"><span class="benefit-icon">▤</span><div><h3>Informação para decidir</h3><p>Organização das informações contábeis para apoiar o planejamento e a gestão empresarial.</p></div></div>
+   <div class="benefit"><span class="benefit-icon">♡</span><div><h3>Atendimento próximo</h3><p>Uma equipe preparada para entender as particularidades da sua empresa e orientar os próximos passos.</p></div></div>
+  </div>
+ </div>
+</div></section>
+<section class="services" id="solucoes"><div class="wrap">
+ <div class="section-head"><span class="kicker">Soluções para sua empresa</span><h2>Do dia a dia contábil à regularização do seu negócio.</h2><p>Serviços integrados para empresas de diferentes portes e segmentos, com atendimento alinhado ao regime tributário, às atividades e às necessidades de cada cliente.</p></div>
+ <div class="service-grid">
+  <article class="service"><span class="num">01</span><h3>Contabilidade empresarial</h3><p>Escrituração, demonstrações contábeis e acompanhamento das informações necessárias à gestão da empresa.</p></article>
+  <article class="service"><span class="num">02</span><h3>Fiscal e tributário</h3><p>Cuidamos das rotinas fiscais e tributárias da empresa: apuração de impostos, conferência e entrega de declarações e demais obrigações acessórias, acompanhamento da legislação e orientação para manter a empresa em conformidade com suas responsabilidades fiscais.</p></article>
+  <article class="service"><span class="num">03</span><h3>Departamento pessoal</h3><p>Admissões, folha de pagamento, férias, rescisões e rotinas trabalhistas e previdenciárias.</p></article>
+  <article class="service"><span class="num">04</span><h3>Abertura e alterações</h3><p>Suporte nos processos de abertura, alteração cadastral, enquadramento e encerramento de empresas.</p></article>
+  <article class="service"><span class="num">05</span><h3>Regularização de CNPJ</h3><p>Análise de pendências e orientação para regularizar CNPJ inapto, suspenso ou com obrigações em atraso.</p></article>
+  <article class="service"><span class="num">06</span><h3>Planejamento tributário</h3><p>Avaliação do regime tributário e das alternativas aplicáveis à realidade da empresa.</p></article>
+  <article class="service"><span class="num">07</span><h3>BPO contábil</h3><p>Terceirização e apoio às rotinas contábeis da empresa, incluindo organização e classificação de documentos, lançamentos, conciliações e fechamento contábil. Mais organização e informações contábeis confiáveis para apoiar a gestão, conforme o escopo contratado.</p></article>
+  <article class="service"><span class="num">08</span><h3>Assessoria empresarial</h3><p>Orientação e suporte para decisões administrativas, fiscais e contábeis ao longo da jornada empresarial.</p></article>
+ </div>
+</div></section>
+<section class="method" id="metodo"><div class="wrap">
+ <div class="section-head"><span class="kicker">Como começamos</span><h2>Atendimento claro desde o primeiro contato.</h2><p>Entendemos a situação da sua empresa e indicamos o caminho mais adequado para atender às suas necessidades.</p></div>
+ <div class="method-grid">
+  <article class="step"><h3>Você nos procura</h3><p>Conte o que sua empresa precisa: contabilidade mensal, abertura, regularização ou orientação.</p></article>
+  <article class="step"><h3>Analisamos o cenário</h3><p>Levantamos as informações necessárias e identificamos as demandas e possíveis pendências.</p></article>
+  <article class="step"><h3>Apresentamos a solução</h3><p>Alinhamos serviços, responsabilidades, documentos e condições de atendimento.</p></article>
+  <article class="step"><h3>Acompanhamos sua empresa</h3><p>Seguimos com o atendimento contábil e empresarial conforme o escopo contratado.</p></article>
+ </div>
+</div></section>
+<section class="about" id="sobre"><div class="wrap about-grid">
+ <div class="about-panel"><div class="big">11 <small>ANOS</small></div><p>Em 2026, celebramos 11 anos do Grupo SG Manancial. Uma trajetória construída com dedicação, confiança e compromisso com empresas e pessoas. Nossa história na contabilidade começou em 1995.</p><div style="height:1px;background:rgba(255,255,255,.2);margin:25px 0"></div><strong style="color:#c9e4d9;font-size:12px;letter-spacing:.12em">GRUPO SG MANANCIAL</strong></div>
+ <div class="about-text"><span class="kicker">Quem somos</span><h2>11 anos de Grupo. Uma história que começou muito antes.</h2><p>A trajetória da Manancial começou em 1995, como uma empresa familiar comprometida com um atendimento próximo e ético. Em 2015, nasceu o Grupo SG Manancial, reunindo diferentes especialidades em uma estrutura integrada. Em 2026, comemoramos 11 anos dessa união.</p><p>Hoje, o Grupo SG Manancial oferece assessoria contábil e empresarial para empresas, organizações, associações e entidades religiosas, reunindo conhecimento técnico e atendimento próximo para cuidar das obrigações e apoiar a gestão.</p><div class="about-points"><span class="pill">11 anos de Grupo</span><span class="pill">Desde 1995</span><span class="pill">Atendimento próximo</span><span class="pill">Equipe especializada</span><span class="pill">Soluções empresariais</span></div></div>
+</div></section>
+<section class="cta"><div class="wrap"><span class="eyebrow">Conte com a SG Manancial</span><h2>Deixe a contabilidade e as obrigações da sua empresa em boas mãos.</h2><p>Converse com nossa equipe, explique o momento do seu negócio e descubra como podemos ajudar com contabilidade, regularização e assessoria empresarial.</p><a class="btn btn-light" href="#contato">Quero falar com a equipe ↗</a></div></section>
+<section class="faq" id="duvidas"><div class="wrap"><div class="section-head"><span class="kicker">Perguntas frequentes</span><h2>Dúvidas sobre contabilidade e regularização.</h2></div><div class="faq-list">
+ <details><summary>Quais empresas a SG Manancial atende?</summary><p>A SG Manancial presta assessoria contábil para empresas de diferentes atividades e portes e também possui experiência no atendimento a ONGs, associações e entidades religiosas. A viabilidade do atendimento é avaliada conforme a necessidade de cada organização.</p></details>
+ <details><summary>Meu CNPJ está inapto. Vocês conseguem regularizar?</summary><p>Sim. A equipe pode analisar a situação cadastral, identificar obrigações e pendências e orientar os procedimentos necessários para solicitar a regularização. O prazo depende da situação da empresa e do processamento pelos órgãos responsáveis.</p></details>
+ <details><summary>Em quanto tempo vocês atendem casos de CNPJ inapto?</summary><p>O atendimento e o início da análise dos procedimentos são realizados em até 24 horas após o recebimento das informações e documentos necessários. A efetiva reativação não é garantida em 24 horas, pois depende da regularização das pendências e do processamento pela Receita Federal e demais órgãos envolvidos.</p></details>
+ <details><summary>Vocês cuidam da abertura de empresas?</summary><p>Sim. A SG Manancial pode orientar e apoiar os procedimentos de abertura, alterações cadastrais e encerramento, conforme a atividade e as necessidades do negócio.</p></details>
+ <details><summary>Como faço para contratar a contabilidade?</summary><p>Entre em contato pelo formulário ou WhatsApp. Nossa equipe entenderá a atividade da empresa, o regime tributário, a localização e as demandas para orientar os próximos passos.</p></details>
+</div></div></section>
+<section class="contact" id="contato"><div class="wrap contact-grid">
+ <div class="contact-info"><span class="kicker">Fale com a SG Manancial</span><h2>Vamos entender o momento do seu escritório?</h2><p>Preencha os dados ao lado. A mensagem será preparada para envio pelo WhatsApp, para que nossa equipe possa entender a necessidade da sua empresa.</p>
+  <div class="contact-item"><strong>WhatsApp / Telefone</strong><a href="https://wa.me/5511913280996" target="_blank" rel="noopener">(11) 91328-0996</a></div>
+  <div class="contact-item"><strong>E-mail</strong><a href="mailto:contato@sgmanancial.com.br">contato@sgmanancial.com.br</a></div>
+  <div class="contact-item"><strong>Site</strong><a href="https://sgmanancial.com.br" target="_blank" rel="noopener">sgmanancial.com.br</a></div>
+ </div>
+ <form id="leadForm">
+  <div class="field"><label for="nome">Seu nome *</label><input id="nome" name="nome" required placeholder="Como podemos chamar você?"></div>
+  <div class="field"><label for="escritorio">Escritório / empresa *</label><input id="escritorio" name="escritorio" required placeholder="Nome do escritório"></div>
+  <div class="field"><label for="telefone">Seu WhatsApp *</label><input id="telefone" name="telefone" required placeholder="(00) 00000-0000"></div>
+  <div class="field"><label for="area">Área de maior necessidade</label><select id="area" name="area"><option>Contabilidade mensal</option><option>Regularização de CNPJ inapto</option><option>Abertura de empresa</option><option>Fiscal e tributário</option><option>Departamento pessoal</option><option>Planejamento tributário</option><option>BPO contábil</option><option>Alteração ou encerramento de empresa</option><option>Outra demanda</option></select></div>
+  <div class="field full"><label for="mensagem">Conte brevemente o que seu escritório precisa</label><textarea id="mensagem" name="mensagem" placeholder="Ex.: precisamos de apoio para organizar a rotina fiscal..."></textarea></div>
+  <button class="btn btn-primary field full" type="submit">Enviar pelo WhatsApp ↗</button>
+  <p class="form-note">Ao clicar, o WhatsApp será aberto com sua mensagem preenchida. Você poderá revisar e enviar.</p>
+ </form>
+</div></section>
+</main>
+<footer><div class="wrap footer-row"><div class="footer-brand">SG MANANCIAL<small>GESTÃO • PROCESSOS • RESULTADOS</small></div><p>© <span id="year"></span> Grupo SG Manancial. Todos os direitos reservados.</p><p><a href="mailto:contato@sgmanancial.com.br">contato@sgmanancial.com.br</a></p></div></footer>
+<a class="float" href="https://wa.me/5511913280996?text=Olá!%20Quero%20conhecer%20as%20soluções%20da%20SG%20Manancial." target="_blank" rel="noopener">WhatsApp ↗</a>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('leadForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const d=new FormData(this);
+ const msg=`Olá! Gostaria de conversar sobre as soluções da SG Manancial.%0A%0ANome: ${encodeURIComponent(d.get('nome'))}%0AEscritório: ${encodeURIComponent(d.get('escritorio'))}%0AWhatsApp: ${encodeURIComponent(d.get('telefone'))}%0AÁrea de interesse: ${encodeURIComponent(d.get('area'))}%0ADetalhes: ${encodeURIComponent(d.get('mensagem')||'Não informado')}`;
+ window.open('https://wa.me/5511913280996?text='+msg,'_blank');
+});
+</script>
+</body></html>
